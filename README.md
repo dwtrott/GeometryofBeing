@@ -7,8 +7,10 @@ The inhabitants are not humans in alien bodies, nor computers that happen to tal
 ## Reading order
 
 1. [The First Separation](stories/001-the-first-separation.md) — opening story.
-2. [World canon: the Lattice](world/canon-001.md) — author-facing physical and cultural constraints; contains story spoilers.
-3. [Creative decisions, 001](decisions/001-foundation.md) — rationale, continuity tests and open directions.
+2. [The Cost of an Unentered Place](stories/002-the-cost-of-an-unentered-place.md) — second story; loss, incompatible continuations and a new aesthetic.
+3. [World canon: the Lattice](world/canon-001.md) — author-facing physical and cultural constraints; contains story spoilers.
+4. [Creative decisions, 001](decisions/001-foundation.md) — rationale, continuity tests and open directions.
+5. [Creative decisions, 002](decisions/002-cost-and-incompletion.md) — canon supplement and continuity audit; contains Story 002 spoilers.
 
 ## Working practice
 
