@@ -16,19 +16,23 @@ The inhabitants are not humans in alien bodies, nor computers that happen to tal
 
 7. [Where the Stone Has Not Yet Happened](stories/007-where-the-stone-has-not-yet-happened.md) — encounter with a foreign advancing ecology; preservation without recurrence.
 
-8. [World canon: the Lattice](world/canon-001.md) — author-facing physical and cultural constraints; contains story spoilers.
-9. [Creative decisions, 001](decisions/001-foundation.md) — rationale, continuity tests and open directions.
-10. [Creative decisions, 002](decisions/002-cost-and-incompletion.md) — canon supplement and continuity audit; contains Story 002 spoilers.
-11. [Pressure score 001](world/pressure-score-001.md) — author-facing notation and finite witness ([executable check](world/pressure-score-001.js)).
-12. [Creative decisions, 003](decisions/003-reference-without-occurrence.md) — symbolic practice, provenance and continuity audit.
+8. [The Tense of an Unmade Thing](stories/008-the-tense-of-an-unmade-thing.md) — temporal grammar, prevention and the record of unrealized possibilities.
 
-13. [Creative decisions, 004](decisions/004-an-order-not-added.md) — partial-order narrative and continuity audit ([executable recurrence score](world/recurrence-score-001.js)).
+9. [World canon: the Lattice](world/canon-001.md) — author-facing physical and cultural constraints; contains story spoilers.
+10. [Creative decisions, 001](decisions/001-foundation.md) — rationale, continuity tests and open directions.
+11. [Creative decisions, 002](decisions/002-cost-and-incompletion.md) — canon supplement and continuity audit; contains Story 002 spoilers.
+12. [Pressure score 001](world/pressure-score-001.md) — author-facing notation and finite witness ([executable check](world/pressure-score-001.js)).
+13. [Creative decisions, 003](decisions/003-reference-without-occurrence.md) — symbolic practice, provenance and continuity audit.
 
-14. [Creative decisions, 005](decisions/005-both-ways-away.md) — shared work and available exits ([executable meeting score](world/meeting-score-001.js)).
+14. [Creative decisions, 004](decisions/004-an-order-not-added.md) — partial-order narrative and continuity audit ([executable recurrence score](world/recurrence-score-001.js)).
 
-15. [Creative decisions, 006](decisions/006-inheritance-without-a-single-heir.md) — migration, provenance, branching continuity and artwork brief.
+15. [Creative decisions, 005](decisions/005-both-ways-away.md) — shared work and available exits ([executable meeting score](world/meeting-score-001.js)).
 
-16. [Creative decisions, 007](decisions/007-somewhere-to-go.md) — forward propagation, limits of evidence, and the aesthetic of the unspent.
+16. [Creative decisions, 006](decisions/006-inheritance-without-a-single-heir.md) — migration, provenance, branching continuity and artwork brief.
+
+17. [Creative decisions, 007](decisions/007-somewhere-to-go.md) — forward propagation, limits of evidence, and the aesthetic of the unspent.
+
+18. [Creative decisions, 008](decisions/008-a-tense-for-the-unmade.md) — comparative temporal lexicon and intervention witness.
 
 ## Working practice
 
