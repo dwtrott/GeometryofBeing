@@ -22,6 +22,8 @@ The inhabitants are not humans in alien bodies, nor computers that happen to tal
 
 10. [The Measure of the Missing](stories/010-the-measure-of-the-missing.md) — seven material elegies; relational loss, uncertain extinction and the end of remembrance.
 
+11. [The Season of Too Many Entrances](stories/011-the-season-of-too-many-entrances.md) — abundance, selective coupling and the work of maintaining local difference.
+
 ## Author-facing materials
 
 1. [World canon: the Lattice](world/canon-001.md) — author-facing physical and cultural constraints; contains story spoilers.
@@ -43,6 +45,8 @@ The inhabitants are not humans in alien bodies, nor computers that happen to tal
 11. [Creative decisions, 009](decisions/009-an-entrance-is-not-an-occurrence.md) — evidence lineage, causal ambiguity, robust repair and artwork brief.
 
 12. [Creative decisions, 010](decisions/010-the-loss-is-not-the-interval.md) — performance instructions, altered survivors, memorial limits and continuity audit.
+
+13. [Creative decisions, 011](decisions/011-a-distance-made-again.md) — developmental opportunity, coupling order, nonparticipation costs and artwork brief.
 
 ## Working practice
 
