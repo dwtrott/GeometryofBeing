@@ -24,6 +24,8 @@ The inhabitants are not humans in alien bodies, nor computers that happen to tal
 
 11. [The Season of Too Many Entrances](stories/011-the-season-of-too-many-entrances.md) — abundance, selective coupling and the work of maintaining local difference.
 
+12. [The Things That Did Not Make It](stories/012-the-things-that-did-not-make-it.md) — developmental succession, overlapping kinship and formative conditions that need not persist.
+
 ## Author-facing materials
 
 1. [World canon: the Lattice](world/canon-001.md) — author-facing physical and cultural constraints; contains story spoilers.
@@ -47,6 +49,8 @@ The inhabitants are not humans in alien bodies, nor computers that happen to tal
 12. [Creative decisions, 010](decisions/010-the-loss-is-not-the-interval.md) — performance instructions, altered survivors, memorial limits and continuity audit.
 
 13. [Creative decisions, 011](decisions/011-a-distance-made-again.md) — developmental opportunity, coupling order, nonparticipation costs and artwork brief.
+
+14. [Creative decisions, 012](decisions/012-formative-conditions.md) — formative history, ongoing provision, timing-window witness and artwork brief.
 
 ## Working practice
 
