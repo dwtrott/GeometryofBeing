@@ -20,23 +20,29 @@ The inhabitants are not humans in alien bodies, nor computers that happen to tal
 
 9. [The Weight of One Darkening](stories/009-the-weight-of-one-darkening.md) — ninth story; conflicting causal accounts, provenance and repair without adjudication.
 
-10. [World canon: the Lattice](world/canon-001.md) — author-facing physical and cultural constraints; contains story spoilers.
-11. [Creative decisions, 001](decisions/001-foundation.md) — rationale, continuity tests and open directions.
-12. [Creative decisions, 002](decisions/002-cost-and-incompletion.md) — canon supplement and continuity audit; contains Story 002 spoilers.
-13. [Pressure score 001](world/pressure-score-001.md) — author-facing notation and finite witness ([executable check](world/pressure-score-001.js)).
-14. [Creative decisions, 003](decisions/003-reference-without-occurrence.md) — symbolic practice, provenance and continuity audit.
+10. [The Measure of the Missing](stories/010-the-measure-of-the-missing.md) — seven material elegies; relational loss, uncertain extinction and the end of remembrance.
 
-15. [Creative decisions, 004](decisions/004-an-order-not-added.md) — partial-order narrative and continuity audit ([executable recurrence score](world/recurrence-score-001.js)).
+## Author-facing materials
 
-16. [Creative decisions, 005](decisions/005-both-ways-away.md) — shared work and available exits ([executable meeting score](world/meeting-score-001.js)).
+1. [World canon: the Lattice](world/canon-001.md) — author-facing physical and cultural constraints; contains story spoilers.
+2. [Creative decisions, 001](decisions/001-foundation.md) — rationale, continuity tests and open directions.
+3. [Creative decisions, 002](decisions/002-cost-and-incompletion.md) — canon supplement and continuity audit; contains Story 002 spoilers.
+4. [Pressure score 001](world/pressure-score-001.md) — author-facing notation and finite witness ([executable check](world/pressure-score-001.js)).
+5. [Creative decisions, 003](decisions/003-reference-without-occurrence.md) — symbolic practice, provenance and continuity audit.
 
-17. [Creative decisions, 006](decisions/006-inheritance-without-a-single-heir.md) — migration, provenance, branching continuity and artwork brief.
+6. [Creative decisions, 004](decisions/004-an-order-not-added.md) — partial-order narrative and continuity audit ([executable recurrence score](world/recurrence-score-001.js)).
 
-18. [Creative decisions, 007](decisions/007-somewhere-to-go.md) — forward propagation, limits of evidence, and the aesthetic of the unspent.
+7. [Creative decisions, 005](decisions/005-both-ways-away.md) — shared work and available exits ([executable meeting score](world/meeting-score-001.js)).
 
-19. [Creative decisions, 008](decisions/008-a-tense-for-the-unmade.md) — comparative temporal lexicon and intervention witness.
+8. [Creative decisions, 006](decisions/006-inheritance-without-a-single-heir.md) — migration, provenance, branching continuity and artwork brief.
 
-20. [Creative decisions, 009](decisions/009-an-entrance-is-not-an-occurrence.md) — evidence lineage, causal ambiguity, robust repair and artwork brief.
+9. [Creative decisions, 007](decisions/007-somewhere-to-go.md) — forward propagation, limits of evidence, and the aesthetic of the unspent.
+
+10. [Creative decisions, 008](decisions/008-a-tense-for-the-unmade.md) — comparative temporal lexicon and intervention witness.
+
+11. [Creative decisions, 009](decisions/009-an-entrance-is-not-an-occurrence.md) — evidence lineage, causal ambiguity, robust repair and artwork brief.
+
+12. [Creative decisions, 010](decisions/010-the-loss-is-not-the-interval.md) — performance instructions, altered survivors, memorial limits and continuity audit.
 
 ## Working practice
 
