@@ -28,6 +28,8 @@ The inhabitants are not humans in alien bodies, nor computers that happen to tal
 
 13. [The Place to Which Nothing Was Late](stories/013-the-place-to-which-nothing-was-late.md) — material play, habituation and preparations for overturned preparations.
 
+14. [Two Ways of Making the Same Stone](stories/014-two-ways-of-making-the-same-stone.md) — convergent material traditions, partial translation and a work sustained by their difference.
+
 ## Author-facing materials
 
 1. [World canon: the Lattice](world/canon-001.md) — author-facing physical and cultural constraints; contains story spoilers.
@@ -55,6 +57,8 @@ The inhabitants are not humans in alien bodies, nor computers that happen to tal
 14. [Creative decisions, 012](decisions/012-formative-conditions.md) — formative history, ongoing provision, timing-window witness and artwork brief.
 
 15. [Creative decisions, 013](decisions/013-the-preparation-for-the-removal.md) — receiving history, recursive play, safeguards and artwork concept.
+
+16. [Creative decisions, 014](decisions/014-the-difference-that-travels.md) — operational equivalence, distinguishing interventions, completion semantics and artwork brief.
 
 ## Working practice
 
