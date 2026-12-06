@@ -12,15 +12,19 @@ The inhabitants are not humans in alien bodies, nor computers that happen to tal
 4. [The Order of the Rain](stories/004-the-order-of-the-rain.md) — fourth story; two valid reading orders, local time and a common artwork.
 5. [The Space Between Two Returns](stories/005-the-space-between-two-returns.md) — fifth story; reciprocal artwork, nonparticipation and the difference between a recording and a live relation.
 
-6. [World canon: the Lattice](world/canon-001.md) — author-facing physical and cultural constraints; contains story spoilers.
-7. [Creative decisions, 001](decisions/001-foundation.md) — rationale, continuity tests and open directions.
-8. [Creative decisions, 002](decisions/002-cost-and-incompletion.md) — canon supplement and continuity audit; contains Story 002 spoilers.
-9. [Pressure score 001](world/pressure-score-001.md) — author-facing notation and finite witness ([executable check](world/pressure-score-001.js)).
-10. [Creative decisions, 003](decisions/003-reference-without-occurrence.md) — symbolic practice, provenance and continuity audit.
+6. [A Geography of What Continues](stories/006-a-geography-of-what-continues.md) — natural-history fragments; migration, branching identity and inheritance.
 
-11. [Creative decisions, 004](decisions/004-an-order-not-added.md) — partial-order narrative and continuity audit ([executable recurrence score](world/recurrence-score-001.js)).
+7. [World canon: the Lattice](world/canon-001.md) — author-facing physical and cultural constraints; contains story spoilers.
+8. [Creative decisions, 001](decisions/001-foundation.md) — rationale, continuity tests and open directions.
+9. [Creative decisions, 002](decisions/002-cost-and-incompletion.md) — canon supplement and continuity audit; contains Story 002 spoilers.
+10. [Pressure score 001](world/pressure-score-001.md) — author-facing notation and finite witness ([executable check](world/pressure-score-001.js)).
+11. [Creative decisions, 003](decisions/003-reference-without-occurrence.md) — symbolic practice, provenance and continuity audit.
 
-12. [Creative decisions, 005](decisions/005-both-ways-away.md) — shared work and available exits ([executable meeting score](world/meeting-score-001.js)).
+12. [Creative decisions, 004](decisions/004-an-order-not-added.md) — partial-order narrative and continuity audit ([executable recurrence score](world/recurrence-score-001.js)).
+
+13. [Creative decisions, 005](decisions/005-both-ways-away.md) — shared work and available exits ([executable meeting score](world/meeting-score-001.js)).
+
+14. [Creative decisions, 006](decisions/006-inheritance-without-a-single-heir.md) — migration, provenance, branching continuity and artwork brief.
 
 ## Working practice
 
