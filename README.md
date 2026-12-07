@@ -30,6 +30,8 @@ The inhabitants are not humans in alien bodies, nor computers that happen to tal
 
 14. [Two Ways of Making the Same Stone](stories/014-two-ways-of-making-the-same-stone.md) — convergent material traditions, partial translation and a work sustained by their difference.
 
+15. [The Shape Before the Water](stories/015-the-shape-before-the-water.md) — archaeology, destructive observation and the difference between a ruin and its reenactments.
+
 ## Author-facing materials
 
 1. [World canon: the Lattice](world/canon-001.md) — author-facing physical and cultural constraints; contains story spoilers.
@@ -59,6 +61,8 @@ The inhabitants are not humans in alien bodies, nor computers that happen to tal
 15. [Creative decisions, 013](decisions/013-the-preparation-for-the-removal.md) — receiving history, recursive play, safeguards and artwork concept.
 
 16. [Creative decisions, 014](decisions/014-the-difference-that-travels.md) — operational equivalence, distinguishing interventions, completion semantics and artwork brief.
+
+17. [Creative decisions, 015](decisions/015-the-trace-consumed-by-reading.md) — archaeological ambiguity, costs of observation and restraint, and an artwork concept.
 
 ## Working practice
 
