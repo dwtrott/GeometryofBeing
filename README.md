@@ -34,6 +34,8 @@ The inhabitants are not humans in alien bodies, nor computers that happen to tal
 
 16. [The Width Left by Passage](stories/016-the-width-left-by-passage.md) — seasonal hospitality, residual affordances and a receiving place altered by unrelated arrivals.
 
+17. [The Distance of a Second Alteration](stories/017-the-distance-of-a-second-alteration.md) — a material atlas, changing routes, partial migration and the difference between an enactable itinerary and a live passage.
+
 ## Author-facing materials
 
 1. [World canon: the Lattice](world/canon-001.md) — author-facing physical and cultural constraints; contains story spoilers.
@@ -67,6 +69,8 @@ The inhabitants are not humans in alien bodies, nor computers that happen to tal
 17. [Creative decisions, 015](decisions/015-the-trace-consumed-by-reading.md) — archaeological ambiguity, costs of observation and restraint, and an artwork concept.
 
 18. [Creative decisions, 016](decisions/016-a-place-not-made-for-the-next.md) — nonreciprocal hospitality, finite receiving capacity, continuity audit and artwork concept.
+
+19. [Creative decisions, 017](decisions/017-the-distance-of-a-second-alteration.md) — route composition, local provenance, continuity audit and artwork concept.
 
 ## Working practice
 
