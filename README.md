@@ -36,6 +36,8 @@ The inhabitants are not humans in alien bodies, nor computers that happen to tal
 
 17. [The Distance of a Second Alteration](stories/017-the-distance-of-a-second-alteration.md) — a material atlas, changing routes, partial migration and the difference between an enactable itinerary and a live passage.
 
+18. [The Flourish That Goes Away](stories/018-the-flourish-that-goes-away.md) — vernacular ornament, abundance, relinquishing forms and persistent local styles.
+
 ## Author-facing materials
 
 1. [World canon: the Lattice](world/canon-001.md) — author-facing physical and cultural constraints; contains story spoilers.
@@ -71,6 +73,8 @@ The inhabitants are not humans in alien bodies, nor computers that happen to tal
 18. [Creative decisions, 016](decisions/016-a-place-not-made-for-the-next.md) — nonreciprocal hospitality, finite receiving capacity, continuity audit and artwork concept.
 
 19. [Creative decisions, 017](decisions/017-the-distance-of-a-second-alteration.md) — route composition, local provenance, continuity audit and artwork concept.
+
+20. [Creative decisions, 018](decisions/018-the-flourish-that-goes-away.md) — aesthetic plurality, provisional and persistent forms, continuity audit and artwork concept.
 
 ## Working practice
 
