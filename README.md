@@ -40,6 +40,8 @@ The inhabitants are not humans in alien bodies, nor computers that happen to tal
 
 19. [The Season in a Single Grain](stories/019-the-season-in-a-single-grain.md) — reciprocal influence across radically unequal durations, material accumulation and a new unseasonal aesthetic.
 
+20. [The Word with a Cold Side](stories/020-the-word-with-a-cold-side.md) — thermal language during drought; reference paths, common warmth and an aesthetic of vanishing contrast.
+
 ## Author-facing materials
 
 1. [World canon: the Lattice](world/canon-001.md) — author-facing physical and cultural constraints; contains story spoilers.
@@ -79,6 +81,8 @@ The inhabitants are not humans in alien bodies, nor computers that happen to tal
 20. [Creative decisions, 018](decisions/018-the-flourish-that-goes-away.md) — aesthetic plurality, provisional and persistent forms, continuity audit and artwork concept.
 
 21. [Creative decisions, 019](decisions/019-the-season-in-a-single-grain.md) — cross-scale provision, causal order, material bookkeeping, continuity audit and artwork concept.
+
+22. [Creative decisions, 020](decisions/020-the-word-with-a-cold-side.md) — thermal contrast, receiving range, artwork brief and twenty-story editorial checkpoint.
 
 ## Working practice
 
