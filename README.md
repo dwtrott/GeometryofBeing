@@ -42,6 +42,8 @@ The inhabitants are not humans in alien bodies, nor computers that happen to tal
 
 20. [The Word with a Cold Side](stories/020-the-word-with-a-cold-side.md) — thermal language during drought; reference paths, common warmth and an aesthetic of vanishing contrast.
 
+21. [The Nearness of Unequal Things](stories/021-the-nearness-of-unequal-things.md) — six local approaches to ordinary affiliation, nontransitive nearness and the beauty of partial participation.
+
 ## Author-facing materials
 
 1. [World canon: the Lattice](world/canon-001.md) — author-facing physical and cultural constraints; contains story spoilers.
@@ -83,6 +85,8 @@ The inhabitants are not humans in alien bodies, nor computers that happen to tal
 21. [Creative decisions, 019](decisions/019-the-season-in-a-single-grain.md) — cross-scale provision, causal order, material bookkeeping, continuity audit and artwork concept.
 
 22. [Creative decisions, 020](decisions/020-the-word-with-a-cold-side.md) — thermal contrast, receiving range, artwork brief and twenty-story editorial checkpoint.
+
+23. [Creative decisions, 021](decisions/021-the-nearness-of-unequal-things.md) — relational ontology, wearing together, artwork concept and continuity audit.
 
 ## Working practice
 
