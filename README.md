@@ -44,6 +44,8 @@ The inhabitants are not humans in alien bodies, nor computers that happen to tal
 
 21. [The Nearness of Unequal Things](stories/021-the-nearness-of-unequal-things.md) — six local approaches to ordinary affiliation, nontransitive nearness and the beauty of partial participation.
 
+22. [The Future Kept Open](stories/022-the-future-kept-open.md) — translated grammatical forms and their margins; material commitment, the cost of keeping a possibility available, and release without fulfillment.
+
 ## Author-facing materials
 
 1. [World canon: the Lattice](world/canon-001.md) — author-facing physical and cultural constraints; contains story spoilers.
@@ -87,6 +89,8 @@ The inhabitants are not humans in alien bodies, nor computers that happen to tal
 22. [Creative decisions, 020](decisions/020-the-word-with-a-cold-side.md) — thermal contrast, receiving range, artwork brief and twenty-story editorial checkpoint.
 
 23. [Creative decisions, 021](decisions/021-the-nearness-of-unequal-things.md) — relational ontology, wearing together, artwork concept and continuity audit.
+
+24. [Creative decisions, 022](decisions/022-the-future-kept-open.md) — future-directed provision, local release, state witness, artwork concept and continuity audit.
 
 ## Working practice
 
