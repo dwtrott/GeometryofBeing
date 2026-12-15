@@ -46,6 +46,8 @@ The inhabitants are not humans in alien bodies, nor computers that happen to tal
 
 22. [The Future Kept Open](stories/022-the-future-kept-open.md) — translated grammatical forms and their margins; material commitment, the cost of keeping a possibility available, and release without fulfillment.
 
+23. [The Plural That Cannot Be Divided](stories/023-the-plural-that-cannot-be-divided.md) — five translated measures; individual availability, joint compatibility, overlapping participation and historical provenance.
+
 ## Author-facing materials
 
 1. [World canon: the Lattice](world/canon-001.md) — author-facing physical and cultural constraints; contains story spoilers.
