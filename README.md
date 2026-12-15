@@ -94,6 +94,8 @@ The inhabitants are not humans in alien bodies, nor computers that happen to tal
 
 24. [Creative decisions, 022](decisions/022-the-future-kept-open.md) — future-directed provision, local release, state witness, artwork concept and continuity audit.
 
+25. [Creative decisions, 023](decisions/023-measures.md) — local measures, higher-order compatibility, overlapping participation, artwork concept and continuity audit.
+
 ## Working practice
 
 The fiction is original. Technical language is a narrative design tool, not a claim that a particular physical system has consciousness. The canon distinguishes fixed premises from unresolved hypotheses. New stories may expose flaws in the inhabitants' explanations but should not silently change the physical constraints.
