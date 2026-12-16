@@ -48,6 +48,8 @@ The inhabitants are not humans in alien bodies, nor computers that happen to tal
 
 23. [The Plural That Cannot Be Divided](stories/023-the-plural-that-cannot-be-divided.md) — five translated measures; individual availability, joint compatibility, overlapping participation and historical provenance.
 
+24. [The Other End of Beauty](stories/024-the-other-end-of-beauty.md) — alternating local registers; material consequences of ornament, downstream aesthetic differences, and receiving as part of a work.
+
 ## Author-facing materials
 
 1. [World canon: the Lattice](world/canon-001.md) — author-facing physical and cultural constraints; contains story spoilers.
@@ -95,6 +97,8 @@ The inhabitants are not humans in alien bodies, nor computers that happen to tal
 24. [Creative decisions, 022](decisions/022-the-future-kept-open.md) — future-directed provision, local release, state witness, artwork concept and continuity audit.
 
 25. [Creative decisions, 023](decisions/023-measures.md) — local measures, higher-order compatibility, overlapping participation, artwork concept and continuity audit.
+
+26. [Creative decisions, 024](decisions/024-other-end.md) — distributed material burdens, accounting witness, artwork concept and continuity audit.
 
 ## Working practice
 
