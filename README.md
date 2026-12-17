@@ -50,6 +50,8 @@ The inhabitants are not humans in alien bodies, nor computers that happen to tal
 
 24. [The Other End of Beauty](stories/024-the-other-end-of-beauty.md) — alternating local registers; material consequences of ornament, downstream aesthetic differences, and receiving as part of a work.
 
+25. [The Interval That Does Not Accumulate](stories/025-the-interval-that-does-not-accumulate.md) — intermittent activity, live quiet, residual traces and a work in which stillness participates.
+
 ## Author-facing materials
 
 1. [World canon: the Lattice](world/canon-001.md) — author-facing physical and cultural constraints; contains story spoilers.
@@ -99,6 +101,8 @@ The inhabitants are not humans in alien bodies, nor computers that happen to tal
 25. [Creative decisions, 023](decisions/023-measures.md) — local measures, higher-order compatibility, overlapping participation, artwork concept and continuity audit.
 
 26. [Creative decisions, 024](decisions/024-other-end.md) — distributed material burdens, accounting witness, artwork concept and continuity audit.
+
+27. [Creative decisions, 025](decisions/025-quiet-interval.md) — local activity and viability, temporal measure, two-plate artwork and twenty-five-story editorial checkpoint.
 
 ## Working practice
 
