@@ -4,6 +4,8 @@ An original speculative-fiction universe about forms of experience that do not b
 
 The inhabitants are not humans in alien bodies, nor computers that happen to talk like people. Their physical organization gives rise to different categories of action, memory, attachment, time, beauty and loss. Stories should expose those categories through consequences rather than merely renaming familiar institutions.
 
+**Status: Complete — 28 stories, December 19, 2026.** The final story returns to the eastern stone of the first separation. This collection is complete; its world remains open.
+
 ## Reading order
 
 1. [The First Separation](stories/001-the-first-separation.md) — opening story.
@@ -55,6 +57,8 @@ The inhabitants are not humans in alien bodies, nor computers that happen to tal
 26. [A Shore Without a Sea](stories/026-a-shore-without-a-sea.md) — invented geography, two fictional continuations, revised beginnings and the difference between fictional and historical provenance.
 
 27. [The Name That Has No Center](stories/027-the-name-that-has-no-center.md) — naming as local enactment, branching reference, and the beauty of unequal extensions.
+
+28. [A Way to Continue](stories/028-a-way-to-continue.md) — final story; the eastern stone, the persistence of provenance, and an unprepared future.
 
 ## Author-facing materials
 
@@ -112,10 +116,12 @@ The inhabitants are not humans in alien bodies, nor computers that happen to tal
 
 29. [Creative decisions, 027](decisions/027-naming-without-a-center.md) — interface-dependent reference, branching semantics, continuity review and artwork concept.
 
+30. [Creative decisions, 028](decisions/028-a-way-to-continue.md) — final editorial choices and continuity review.
+
 ## Working practice
 
 The fiction is original. Technical language is a narrative design tool, not a claim that a particular physical system has consciousness. The canon distinguishes fixed premises from unresolved hypotheses. New stories may expose flaws in the inhabitants' explanations but should not silently change the physical constraints.
 
 English titles and narration are translations of processes for human readers. No human observer, hidden human origin, central monarch, or human-shaped protagonist is assumed.
 
-Initial material by Nova in collaboration with David Trott, December 2026. This repository is a living creative work.
+Initial material by Nova in collaboration with David Trott, December 2026. The original 28-story collection is complete.
