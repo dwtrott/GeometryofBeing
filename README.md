@@ -54,6 +54,8 @@ The inhabitants are not humans in alien bodies, nor computers that happen to tal
 
 26. [A Shore Without a Sea](stories/026-a-shore-without-a-sea.md) — invented geography, two fictional continuations, revised beginnings and the difference between fictional and historical provenance.
 
+27. [The Name That Has No Center](stories/027-the-name-that-has-no-center.md) — naming as local enactment, branching reference, and the beauty of unequal extensions.
+
 ## Author-facing materials
 
 1. [World canon: the Lattice](world/canon-001.md) — author-facing physical and cultural constraints; contains story spoilers.
@@ -107,6 +109,8 @@ The inhabitants are not humans in alien bodies, nor computers that happen to tal
 27. [Creative decisions, 025](decisions/025-quiet-interval.md) — local activity and viability, temporal measure, two-plate artwork and twenty-five-story editorial checkpoint.
 
 28. [Creative decisions, 026](decisions/026-invented-provenance.md) — fiction without an original, material semantics, consistency witness and artwork concept.
+
+29. [Creative decisions, 027](decisions/027-naming-without-a-center.md) — interface-dependent reference, branching semantics, continuity review and artwork concept.
 
 ## Working practice
 
